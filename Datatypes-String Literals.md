@@ -19,3 +19,4 @@ Enter a string: Neil Armstrong
 Neil Armstrong
 ```
 ## Result
+Thus the python program is excecuted and verified.
